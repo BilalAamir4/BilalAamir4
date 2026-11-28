@@ -5,7 +5,7 @@ BSIT student at Bahria University Islamabad (graduating 2027).
 
 - 🔭 **Currently building:** Insightex, a timestamp-grounded knowledge base for code-switched lecture videos (my final year project)
 - 🤖 **Focus areas:** multi-agent orchestration, tool calling, A2A, human-in-the-loop, RAG (corrective / self-RAG, knowledge-graph retrieval) and LLM evaluation
-- 💼 **Open to:** AI Engineer / LLM Engineer roles and internships
+- 💼 **Open to:** AI Engineer / LLM Engineer roles 
 - 📫 **Reach me:** [bilalaamirr@gmail.com](mailto:bilalaamirr@gmail.com) · [LinkedIn](https://linkedin.com/in/bilal-aamir)
 
 ## 🚀 Featured Projects
