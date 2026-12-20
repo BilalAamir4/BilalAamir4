@@ -1,4 +1,4 @@
-# Hi, I'm Bilal 👋
+# Hi, I'm Bilal 
 
 **AI Engineer in the making**: I build LLM applications and agentic systems with LangChain and LangGraph, and I evaluate them with real numbers for accuracy, cost and latency.
 BSIT student at Bahria University Islamabad (graduating 2027).
